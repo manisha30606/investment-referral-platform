@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@import '@fontsource/fraunces/500.css';
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/500-italic.css';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@config '../tailwind.config.js';
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0c1613;
+  background-image:
+    radial-gradient(ellipse 900px 500px at 12% -10%, rgba(203, 154, 68, 0.07), transparent),
+    radial-gradient(ellipse 700px 500px at 110% 10%, rgba(111, 207, 158, 0.05), transparent);
+  background-attachment: fixed;
+  color: #f1ecdd;
+  font-family: 'IBM Plex Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background-color: rgba(203, 154, 68, 0.35);
+}
+
+/* Tabular numerals everywhere a rupee figure appears — a ledger's numbers
+   line up in columns, they don't jitter with proportional widths. */
+.tabular-nums,
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
